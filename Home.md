@@ -10,6 +10,6 @@ Greetings from Team 04 CMPUT301F21T04! Welcome to Habitize's wiki page.
 | Kamillah Hasham    | kamillah  |
 | Stan Fedyk         | sfedyk    |
 # Meeting Minutes
-* 
+* [Oct 6th, 2021 Meeting](https://github.com/CMPUT301F21T04/Habitize/wiki/Oct-6th,-2021-Meeting)
 # Project Milestones
 # Misc
