@@ -13,7 +13,7 @@
 * [Oct 6th, 2021 Meeting](https://github.com/CMPUT301F21T04/Habitize/wiki/Oct-6th,-2021-Meeting)
 # Project Milestones
 * Part 1:
-** [Team Members](https://github.com/CMPUT301F21T04/Habitize/blob/898b445867ec1ef8fdc1498657d12ffef00e715a/doc/team.txt)
+> * [Team Members](https://github.com/CMPUT301F21T04/Habitize/blob/898b445867ec1ef8fdc1498657d12ffef00e715a/doc/team.txt)
 
 * Part 2:
 > * [Backlog](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2---Backlog)
