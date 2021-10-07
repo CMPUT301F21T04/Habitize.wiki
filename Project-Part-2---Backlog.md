@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F21T04/Habitize/issues/26#issuecomment-937753788)
