@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F21T04/Habitize/issues/26#issuecomment-937753788)
+![](https://user-images.githubusercontent.com/34349409/136385851-78f69bbe-2a98-4e2c-9495-9b98750a8ac3.PNG)
