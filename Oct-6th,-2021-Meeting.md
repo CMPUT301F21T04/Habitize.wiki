@@ -12,9 +12,9 @@
 - Established weekly meeting times online when everyone is free (Saturday @8:00pm)
 - Established as needed meetings in person when everyone is free (Thursdays, flexible) 
 - Established Tool use (using google docs, Discord)
+- Completed backlog together
 
 # To Do:
 - Creating UML 
 - Complete CRC cards
-- Completing Backlog (risk and difficulty)
 - Finalizing UI
