@@ -17,4 +17,6 @@
 # To Do:
 - Creating UML 
 - Complete CRC cards
-- Finalizing UI
+- Finalize UI
+- Draft a storyboard
+
