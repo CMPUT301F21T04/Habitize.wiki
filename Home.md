@@ -18,6 +18,7 @@
 * Part 2:
 > * [Backlog](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2---Backlog)
 > * [Storyboard](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2---Storyboard)
+> * [CRC](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2---CRC)
 * Part 3:
 
 * Part 4:
