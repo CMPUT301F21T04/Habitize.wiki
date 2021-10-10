@@ -1,1 +1,0 @@
-[Storyboard 1](https://www.figma.com/file/WgY0ChQyWQcxAkjnopUoEu/Habitize-Draft-Design?node-id=0%3A1)
