@@ -6,5 +6,9 @@ First draft of storyboard:
 
 Second draft of storyboard (based on the first draft design):
 
+The whole storyboard adobe xd link:
 https://xd.adobe.com/view/10df37b4-5fee-440a-931f-ba185b31b3bb-458c/flow 
+
+Functional prototype:
+https://xd.adobe.com/embed/b98d1713-05f4-447d-b739-e6d0840b29bd-ecde/
 
