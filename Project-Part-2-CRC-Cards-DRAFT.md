@@ -6,5 +6,6 @@ Draft #1:
 
 ![](https://user-images.githubusercontent.com/34349409/136397316-84c5594c-c9f4-4f4b-8518-da535be50a60.PNG)
 
-Draft #2:
+Draft #2:  
+
 https://docs.google.com/document/u/1/d/e/2PACX-1vRA9Ngtu8xoNQl8Vk-xYlCZMVlcfaSHv5zvlRJE-c4t0UzV_c6rsGUtc0YOBjn_5cBUMeGiB2CJZwFc/pub
