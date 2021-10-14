@@ -17,9 +17,11 @@
 > * [Team Members](https://github.com/CMPUT301F21T04/Habitize/blob/898b445867ec1ef8fdc1498657d12ffef00e715a/doc/team.txt)
 
 * Part 2:
-> * [Backlog](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2---Backlog)
-> * [Storyboard DRAFTS](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2--Storyboard-UI-mockups-DRAFTS)
-> * 
+> * FINAL:
+>> * [Backlog](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2---Backlog)
+>> * [Storyboard/UI Mockup DRAFTS](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2--Storyboard-UI-mockups-DRAFTS)
+> * [Storyboard/UI Mockup FINAL](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2--Storyboard-UI-mockups-FINAL)
+> * DRAFTS:
 > * [CRC Cards DRAFTS](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2-CRC-Cards-DRAFT)
 > * [CRC Cards FINAL](https://github.com/CMPUT301F21T04/Habitize/wiki/CRC-Cards-FINAL)
 * Part 3:
