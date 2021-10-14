@@ -8,6 +8,6 @@ First draft of storyboard:
 
 [Design Idea 3 using Adobe XD](https://xd.adobe.com/view/10df37b4-5fee-440a-931f-ba185b31b3bb-458c/flow ). 
 
-[Design Idea 3 Cont. (Functional)](https://xd.adobe.com/embed/b98d1713-05f4-447d-b739-e6d0840b29bd-ecde/). 
+[Design Idea 3 Continued (Functional/Interactive Version)](https://xd.adobe.com/embed/b98d1713-05f4-447d-b739-e6d0840b29bd-ecde/). 
 
 
