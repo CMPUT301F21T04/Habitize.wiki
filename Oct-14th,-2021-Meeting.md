@@ -18,4 +18,4 @@
 - Upload pdf displaying all of the story board and its flow arrows
 - Put in new streaks and progress bar idea in story board
 - Show an enable geo location button upon completing a habit 
-- Complete comments on story board
+- Complete comments on story board with potential errors the user might encounter
