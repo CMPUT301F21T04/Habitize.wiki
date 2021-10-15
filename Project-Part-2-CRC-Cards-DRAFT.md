@@ -9,7 +9,7 @@
 # Draft #2:    
 https://drive.google.com/file/d/1Jiz_din11gwDGBZoeE3qDZ_wbfMxOEhz/view?usp=sharing
 
-#Draft #3:
+# Draft #3:
 https://github.com/CMPUT301F21T04/Habitize/issues/26#issuecomment-943921743
 
 
