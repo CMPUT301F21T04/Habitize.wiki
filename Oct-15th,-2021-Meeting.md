@@ -4,7 +4,7 @@
 [x] Stan<br/>
 [x] Rachel R<br/>
 [x] Rachel P<br/>
-
+- Unplanned meeting
 
 # Notes:
 - Meeting for completing project part 2
