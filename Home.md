@@ -20,7 +20,7 @@
 * Part 2:
 > * FINAL:
 >> * [Backlog](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2---Backlog)
->> * [CRC Cards FINAL](https://github.com/CMPUT301F21T04/Habitize/wiki/CRC-Cards-FINAL)
+>> * [CRC Cards FINAL](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2-CRC-Cards-FINAL)
 >> * [Storyboard/UI Mockup FINAL](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2--Storyboard-UI-mockups-FINAL)
 
 > * DRAFTS:
