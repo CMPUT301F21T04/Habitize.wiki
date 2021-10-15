@@ -9,6 +9,10 @@
 # Draft #2:    
 https://drive.google.com/file/d/1Jiz_din11gwDGBZoeE3qDZ_wbfMxOEhz/view?usp=sharing
 
+#Draft #3:
+https://github.com/CMPUT301F21T04/Habitize/issues/26#issuecomment-943921743
+
+
 Changes:
 * Removed knows tags and difficulty in Habit since we dont have in UI yet
 * Removed “Displays the top 3 users on the app” because we won’t be implementing leaderboard in the UI Mockup
