@@ -1,1 +1,1 @@
-*edit here*
+- The final version of the storyboard was created in AdobeXD
