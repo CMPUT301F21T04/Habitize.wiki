@@ -4,6 +4,7 @@
 [x] Stan<br/>
 [x] Rachel R<br/>
 [x] Rachel P<br/>
+[x] Kamilah <br/>
 - Unplanned meeting
 
 # Notes:
