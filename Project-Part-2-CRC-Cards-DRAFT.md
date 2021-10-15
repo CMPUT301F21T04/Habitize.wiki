@@ -18,3 +18,6 @@ Changes:
 * Edited ViewActivity
 * Edited signUpActivity
 * Added Streaks and Progress bar idea with XP
+
+# Draft #3:
+[Recent CRC Draft](https://drive.google.com/drive/u/0/folders/0AD75iEL0mv0mUk9PVA)
