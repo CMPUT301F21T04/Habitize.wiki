@@ -10,4 +10,8 @@ First draft of storyboard:
 
 [Design Idea 3 Continued (Functional/Interactive Version)](https://xd.adobe.com/embed/b98d1713-05f4-447d-b739-e6d0840b29bd-ecde/). 
 
+[Design Idea 3 using Adobe XD] (VERSION SELECTED FOR FURTHER DEVELOPMENT) https://xd.adobe.com/view/c9923cc4-891a-4acb-9f3e-5071cc988e2c-9cc1/
+
+
+
 
