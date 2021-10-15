@@ -1,6 +1,6 @@
 # The final version of the storyboard was created in Adobe XD 
 
-[Adobe XD (interactive link)](https://xd.adobe.com/view/1e9c84c6-6357-461c-b37c-39a5f267be58-4bcf/grid). 
+[Adobe XD (interactive link)](https://xd.adobe.com/view/1e9c84c6-6357-461c-b37c-39a5f267be58-4bcf/flow). 
 
 [PDF with all of the storyboard](https://github.com/CMPUT301F21T04/Habitize/files/7356040/HabitizeFinal.pdf). 
 
