@@ -8,4 +8,6 @@
 
 ![FianlSBWoArrows](https://user-images.githubusercontent.com/77629619/137556463-f86a49cd-689c-4afe-b16e-d7516ccd6f95.JPG)
 
+[Comments for Storyboard](https://docs.google.com/document/d/1PnufOgZnDGB-KNXXVguP9HKkILsPPhVaC-O3jFeayfU/edit?usp=sharing)
+
 ![](https://user-images.githubusercontent.com/77629619/137555317-65e04f43-e3d9-416b-b27f-18fa5a4b3b58.JPG)
