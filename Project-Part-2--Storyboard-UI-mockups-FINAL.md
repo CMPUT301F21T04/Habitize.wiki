@@ -1,4 +1,4 @@
-# The final version of the storyboard was created in AdobeXD 
+# The final version of the storyboard was created in Adobe XD 
 
 [Adobe XD (interactive link)](https://xd.adobe.com/view/1e9c84c6-6357-461c-b37c-39a5f267be58-4bcf/). 
 
