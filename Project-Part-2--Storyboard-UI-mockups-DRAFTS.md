@@ -12,6 +12,8 @@ First draft of storyboard:
 
 [Design Idea 3 using Adobe XD (VERSION SELECTED FOR FURTHER DEVELOPMENT)](https://xd.adobe.com/view/c9923cc4-891a-4acb-9f3e-5071cc988e2c-9cc1/)
 
+[Comments for storyboard](https://docs.google.com/document/d/1PnufOgZnDGB-KNXXVguP9HKkILsPPhVaC-O3jFeayfU/edit?usp=sharing)
+
 
 
 
