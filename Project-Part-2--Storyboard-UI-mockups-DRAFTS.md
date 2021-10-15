@@ -14,6 +14,8 @@ First draft of storyboard:
 
 [Comments for storyboard](https://docs.google.com/document/d/1PnufOgZnDGB-KNXXVguP9HKkILsPPhVaC-O3jFeayfU/edit?usp=sharing)
 
+Note: All further updates by team members are shown in the issues page
+
 
 
 
