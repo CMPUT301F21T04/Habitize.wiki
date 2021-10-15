@@ -1,4 +1,5 @@
-The Final version of the crc cards.
+The final version of the CRC cards.
+The PDF of the CRC cards: https://github.com/CMPUT301F21T04/Habitize/issues/24#issuecomment-944643027
 
 ![](https://user-images.githubusercontent.com/77338458/137547835-7e7ffe9d-dbcd-4f78-8df1-0ed707d5a727.PNG)
 ![](https://user-images.githubusercontent.com/77338458/137547836-61c1d734-fb2b-441e-be18-4a440d7dc3b1.PNG)
