@@ -31,7 +31,8 @@
 >> * [CRC Cards DRAFTS](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-2-CRC-Cards-DRAFT)
 
 * Part 3:
-> * SPRINT PLANNING:[DRAFT](https://github.com/CMPUT301F21T04/Habitize/wiki/Sprint-Planning-and-Reviews:)
+> * SPRINT PLANNING:
+>>[DRAFT](https://github.com/CMPUT301F21T04/Habitize/wiki/Sprint-Planning-and-Reviews:)
 * Part 4:
 
 # Misc
