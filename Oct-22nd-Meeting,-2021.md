@@ -12,6 +12,7 @@
 - Discussed srum practices
 - Added firestore into the github
 - Assigning parts in the backlog
+- Sprint planning and reviews
 
 
 # To Do: 
