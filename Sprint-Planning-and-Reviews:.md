@@ -1,8 +1,13 @@
 # Weekly Sprint
 
 Stan:
-Khalid:
-Rachel P:
-Shanemel:
-Rachel R:
-Kamillah:
+Khalid:  
+
+Rachel P:  
+
+Shanemel:  
+
+Rachel R:  
+
+Kamillah:  
+
