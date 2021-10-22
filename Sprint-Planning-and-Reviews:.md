@@ -1,6 +1,7 @@
 # Weekly Sprint
 
-Stan:
+Stan:  
+
 Khalid:  
 
 Rachel P:  
