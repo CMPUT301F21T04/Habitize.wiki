@@ -20,3 +20,4 @@
 - Everybody should be working on their assigned parts
 - If part is finished, free to assign a new part
 - If stuck on part, ask for help and we will assign more people
+- Wednesday have our assigned issues finished by midnight and then assign more issues the next day
