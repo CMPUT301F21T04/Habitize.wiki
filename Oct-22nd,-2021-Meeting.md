@@ -9,6 +9,7 @@
 
 # Notes:
 - Finished the peer review for project part 2
+- STARTING PROJECT PART 3 
 - Discussed srum practices
 - Added firestore into the github
 - Assigning parts in the backlog (One at a time until finished)
