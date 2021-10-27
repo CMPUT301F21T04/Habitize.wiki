@@ -8,7 +8,7 @@ Rachel P:
 
 Shanemel:  
 
-Rachel R:  
+Rachel R: Working on New Habit Screen and view habit scree. 
 
 Kamillah:  
 
