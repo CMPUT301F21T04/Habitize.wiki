@@ -15,6 +15,7 @@
 * [Oct 14th, 2021 Meeting](https://github.com/CMPUT301F21T04/Habitize/wiki/Oct-14th,-2021-Meeting)
 * [Oct 15th, 2021 Meeting](https://github.com/CMPUT301F21T04/Habitize/wiki/Oct-15th,-2021-Meeting)
 * [Oct 22nd, 2021 Meeting](https://github.com/CMPUT301F21T04/Habitize/wiki/Oct-22nd,-2021-Meeting)
+* [Oct 30th, 2021 Meeting](https://github.com/CMPUT301F21T04/Habitize/wiki/Oct-30th,-2021-Meeting)
 
 # Project Milestones
 * Part 1:
