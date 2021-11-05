@@ -33,9 +33,10 @@
 
 * Part 3:
 > * SPRINT PLANNING:
->> *[DRAFT](https://github.com/CMPUT301F21T04/Habitize/wiki/Sprint-Planning-and-Reviews:)
+>> * [DRAFT](https://github.com/CMPUT301F21T04/Habitize/wiki/Sprint-Planning-and-Reviews:)
 > * UML:
->> *[UML FINAL](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-3-UML-FINAL)
+>> * [UML FINAL](https://github.com/CMPUT301F21T04/Habitize/wiki/Project-Part-3-UML-FINAL)
+
 * Part 4:
 
 # Misc
