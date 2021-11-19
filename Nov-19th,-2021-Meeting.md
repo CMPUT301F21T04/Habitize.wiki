@@ -1,12 +1,11 @@
 # Attendance
-[] Khalid<br/>
-[] Shane<br/>
-[] Stan<br/>
-[] Rachel R<br/>
-[] Rachel P<br/>
-[] Kamillah<br/>
+[x] Khalid<br/>
+[x] Shane<br/>
+[x] Stan<br/>
+[x] Rachel R<br/>
+[x] Rachel P<br/>
+[x] Kamillah<br/>
 
 # Notes:
-
-
-# To Do: 
+- Met up in person to discuss
+- Worked on sprint plan and assigned work
