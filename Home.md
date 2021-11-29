@@ -45,4 +45,4 @@
 * Part 4:
 >> * [FINAL UML](https://github.com/CMPUT301F21T04/Habitize/wiki/Final-UML-Diagram)
 # Misc
-[References](https://github.com/CMPUT301F21T04/Habitize/wiki/Final-UML-Diagram)
+[References](https://github.com/CMPUT301F21T04/Habitize/wiki/References)
