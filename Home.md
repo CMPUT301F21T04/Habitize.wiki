@@ -43,6 +43,6 @@
 
 
 * Part 4:
->> * [FINAL UML]((https://user-images.githubusercontent.com/34349409/143824147-4aeb2f07-ddc4-43fa-872c-c65b5f8037c3.png)
+>> * [FINAL UML](https://user-images.githubusercontent.com/34349409/143824147-4aeb2f07-ddc4-43fa-872c-c65b5f8037c3.png)
 # Misc
 [References](https://github.com/CMPUT301F21T04/Habitize/wiki/References)
